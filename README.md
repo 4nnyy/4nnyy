@@ -48,7 +48,7 @@ I care deeply about performance, privacy-first architecture, and polished interf
 
 ![Play Closed Beta](https://img.shields.io/badge/Google%20Play-Closed%20Beta-0D9488?style=flat-square&logo=googleplay&logoColor=white) ![Architecture](https://img.shields.io/badge/Security-Keystore%20AES--GCM-1E293B?style=flat-square)
 
-Offline-first personal expense tracker for Android (`com.pocketfriend.app`) built without logins, ads, or internet permissions in release builds.
+Offline-first personal expense tracker for Android (`tech.annyydev.pocketfriend`) built without logins, ads, or internet permissions in release builds.
 
 - **3-Second Capture:** Plain-line expense input (`chai 15`, `cab 180`) + home-screen quick widget
 - **Encrypted Vault:** Android Keystore AES-GCM local storage with `BiometricPrompt` app lock
