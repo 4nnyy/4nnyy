@@ -36,8 +36,8 @@ I care deeply about performance, privacy-first architecture, and polished interf
 </a>
 </td>
 <td width="50%" align="center" valign="middle">
-<a href="https://gyansetu-by-4niket.vercel.app/">
-<img src="https://www.annyydev.tech/assets/gyansetu-preview.jpg" alt="GyanSetu Preview" width="100%" />
+<a href="https://learnzo-ai.vercel.app/">
+<img src="https://www.annyydev.tech/assets/learnzo-preview.jpg" alt="Learnzo AI Preview" width="100%" />
 </a>
 </td>
 </tr>
@@ -59,17 +59,17 @@ Offline-first personal expense tracker for Android (`tech.annyydev.pocketfriend`
 </td>
 <td width="50%" valign="top">
 
-#### [GyanSetu](https://gyansetu-by-4niket.vercel.app/)
+#### [Learnzo AI](https://learnzo-ai.vercel.app/)
 
 ![Live App](https://img.shields.io/badge/Status-Live%20Web%20App-7C3AED?style=flat-square&logo=vercel&logoColor=white) ![Domain](https://img.shields.io/badge/Domain-AI%20Learning-1E293B?style=flat-square)
 
-Student-first AI doubt-resolution assistant designed around structured explanations from core fundamentals.
+Student-first AI learning assistant designed for step-by-step concepts, exam prep, photo solving, and quizzes in English, Hindi, and Hinglish.
 
-- **Guided Study Modes:** Subject-aware breakdown tailored for conceptual clarity
-- **Interactive Q&A:** Persistent chat context for step-by-step problem solving
-- **Web Delivery:** Fast responsive frontend deployed on Vercel
+- **2M / 5M / 10M Exam Mode:** Structured board & semester answers formatted by marks weightage
+- **Photo Solve & Interactive Quizzes:** Handwritten doubt solving, 5-MCQ quiz cards with live scoring, and printable PDF revision sheets
+- **Multi-Model Reliability:** Streaming web frontend with automatic provider failover on Vercel
 
-`AI API` · `Modern Web` · `UI Design` · **[Open GyanSetu ↗](https://gyansetu-by-4niket.vercel.app/)**
+`AI API` · `Node.js` · `Modern Web` · **[Open Learnzo AI ↗](https://learnzo-ai.vercel.app/)**
 
 </td>
 </tr>
